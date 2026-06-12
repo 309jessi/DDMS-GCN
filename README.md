@@ -352,7 +352,7 @@ If you use this code or the **MA-Pose** dataset in your research, please cite th
   journal = {The Visual Computer},
   year    = {2026},
   publisher = {Springer},
-  note    = {Source code: https://github.com/309jessi/DDMS-GCN ; Archived: https://doi.org/10.5281/zenodo.XXXXXXX},
+  note    = {Source code: https://github.com/309jessi/DMMS-GCN ; Archived: https://doi.org/10.5281/zenodo.20641465},
   doi     = {10.1007/s00371-XXX-XXXXX-X}
 }
 ```
