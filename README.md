@@ -27,11 +27,10 @@ Official implementation of the paper **"Dynamic Multi-Stream Graph Convolutional
 10. [Ablation Studies](#ablation-studies)
 11. [Real-Time Edge Deployment (Raspberry Pi 4B)](#real-time-edge-deployment-raspberry-pi-4b)
 12. [Reproducing the Reported Results](#reproducing-the-reported-results)
-13. [Obtaining a DOI for this Repository](#obtaining-a-doi-for-this-repository)
-14. [Citation](#citation)
-15. [License](#license)
-16. [Acknowledgments](#acknowledgments)
-17. [Contact](#contact)
+13. [Citation](#citation)
+14. [License](#license)
+15. [Acknowledgments](#acknowledgments)
+16. [Contact](#contact)
 
 ---
 
@@ -327,17 +326,6 @@ python DMMS-GCN/pipeline.py --live --window 150 --stride 30
 4. Evaluate with `--eval-only`; confusion matrices and convergence curves are saved to the relevant `outputs/` folder.
 
 If you encounter discrepancies, please open a GitHub issue with your environment details (`pip freeze`), GPU/driver versions, and the exact command used.
-
----
-
-## Obtaining a DOI for this Repository
-
-To satisfy the archival-DOI requirement:
-
-1. Sign in to **[Zenodo](https://zenodo.org/)** with your GitHub account.
-2. Under **Settings → GitHub**, toggle this repository **ON**.
-3. On GitHub, create a tagged **Release** (e.g. `v1.0.0`). Zenodo automatically archives it and mints a DOI.
-4. Copy the minted DOI (e.g. `10.5281/zenodo.XXXXXXX`) into the badge at the top of this file, the [Citation](#citation) block, and the manuscript's *Code availability* statement.
 
 ---
 
